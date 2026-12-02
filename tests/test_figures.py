@@ -53,7 +53,7 @@ def test_current_figures_export_vector_matching_theme_layouts(
             assert "Three" in text and "tranches" in text
         else:
             assert "Annualized net return (%)" in text
-            assert "One book" in text and "Three books" in text
+            assert "One portfolio" in text and "Three portfolios" in text
             assert "Sep 1998–Dec 2021" in text and "Jan 2022–May 2026" in text
         assert not list(svg.iter("{http://www.w3.org/2000/svg}image"))
     assert bounds[0] == bounds[1]

@@ -239,7 +239,9 @@ def calendars(
         ax.set_xlim(left, right)
         ax.set_xticks(range(math.ceil(left), math.floor(right) + 1))
         ax.set_ylim(-0.48, 2.48)
-        ax.set_yticks([2, 1, 0], ["One book", "Two books", "Three books"])
+        ax.set_yticks(
+            [2, 1, 0], ["One portfolio", "Two portfolios", "Three portfolios"]
+        )
         ax.tick_params(labelleft=mobile or index == 0)
         ax.grid(axis="x", color=colors["grid"], lw=0.65)
         ax.set_title(
@@ -258,7 +260,7 @@ def calendars(
         fontsize=13 if mobile else 11,
     )
     fig.subplots_adjust(
-        left=0.28 if mobile else 0.13,
+        left=0.31 if mobile else 0.14,
         right=0.96,
         top=0.89 if mobile else 0.81,
         bottom=0.15 if mobile else 0.28,
