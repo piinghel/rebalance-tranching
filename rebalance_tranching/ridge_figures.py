@@ -319,7 +319,7 @@ def interactive(
                 controlsBelow=True,
                 unit="Indexed growth (log scale)",
                 episodes=[
-                    ["Development", str(part["date"][0]), "2021-12-31"],
+                    ["Validation", str(part["date"][0]), "2021-12-31"],
                     ["Later", "2021-12-31", "2026-05-27"],
                 ],
                 note="Net of 5 bp per dollar traded. Daily P&L per unit of fixed notional, compounded for display; zero-cash Sharpe.",
